@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Push Builder</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="stage" aria-label="Push preview">
+        <div class="phone-surface">
+          <article class="push" id="pushPreview" dir="ltr">
+            <img class="avatar" id="avatarPreview" alt="" src="">
+            <div class="copy">
+              <div class="topline">
+                <strong id="titlePreview">Title</strong>
+                <span id="timePreview">now</span>
+              </div>
+              <p id="messagePreview">$X,XXX USD has been credited to your VISA **** card. Current balance: $XX,XXX USD</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="Push settings">
+        <div class="field">
+          <label for="language">Display</label>
+          <select id="language">
+            <option value="en">English</option>
+            <option value="ar">Arabic</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="titleInput">Title</label>
+          <input id="titleInput" type="text" value="Title">
+        </div>
+
+        <div class="field">
+          <label for="messageInput">Text</label>
+          <textarea id="messageInput" rows="5">$X,XXX USD has been credited to your VISA **** card. Current balance: $XX,XXX USD</textarea>
+        </div>
+
+        <div class="grid">
+          <div class="field">
+            <label for="timeInput">Time</label>
+            <input id="timeInput" type="text" value="now">
+          </div>
+          <div class="field">
+            <label for="widthInput">Width</label>
+            <input id="widthInput" type="range" min="320" max="780" value="780">
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="field">
+            <label for="avatarSize">Avatar size</label>
+            <input id="avatarSize" type="range" min="36" max="96" value="76">
+          </div>
+          <div class="field">
+            <label for="fontSize">Text size</label>
+            <input id="fontSize" type="range" min="16" max="32" value="26">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="avatarInput">Avatar</label>
+          <input id="avatarInput" type="file" accept="image/*">
+        </div>
+
+        <div class="actions">
+          <button id="resetAvatar" type="button">Reset avatar</button>
+          <button id="savePng" type="button">Save screenshot</button>
+        </div>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
